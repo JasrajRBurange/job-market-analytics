@@ -1,117 +1,214 @@
-# Job Market Analytics API
+# 📊 Job Market Analytics Platform
 
-A comprehensive end-to-end data pipeline for analyzing job market trends, salary distributions, and in-demand skills.
+An end-to-end Job Market Analytics Platform built using **FastAPI, PostgreSQL, Pandas ETL, and Power BI**. The application imports job posting data, performs analytics on skills, companies, salaries, and locations, exposes REST APIs, and visualizes insights through an interactive Power BI dashboard.
 
-## 📋 Overview
+---
 
-Job Market Analytics Platform is a data analytics application that collects, processes, and analyzes job posting data.
-The application imports job postings from a large dataset, stores them in PostgreSQL, exposes analytics through FastAPI REST APIs, and visualizes insights using Power BI dashboards.
+## 🚀 Live Demo
 
-## Features
+### 🌐 Live API
+https://job-market-analytics-inql.onrender.com
 
-- FastAPI REST APIs
-- PostgreSQL Database
-- ETL Pipeline
-- Skill Extraction
-- Company Analytics
-- Salary Analytics
-- Job Location Analytics
-- Power BI Dashboard
+### 📖 Swagger Documentation
+https://job-market-analytics-inql.onrender.com/docs
 
-## 🛠️ Tech Stack
+### 💻 GitHub Repository
+https://github.com/JasrajRBurange/job-market-analytics
 
-Backend:
-- FastAPI
-- SQLAlchemy
+---
 
-Database:
-- PostgreSQL
+## 📷 Dashboard
 
-ETL:
-- Pandas
-
-Visualization:
-- Power BI
-
-Language:
-- Python
-
-## 📊 Project Architecture
-
-```
-CSV Dataset
-      │
-      ▼
- ETL Pipeline
-      │
-      ▼
- PostgreSQL
-      │
-      ▼
- FastAPI REST API
-      │
-      ▼
- Power BI Dashboard
-
-```
-
-## Project Structure
-
-backend/
-etl/
-scripts/
-docs/
-requirements.txt
-README.md
-
-## API Endpoints
-
-GET /api/v1/jobs
-GET /api/v1/analytics/skills
-GET /api/v1/analytics/companies
-GET /api/v1/analytics/dashboard
-GET /api/v1/analytics/salary-by-location
-
-## Dashboard
 
 ![Dashboard](assets/dashboard.png)
+```
 
-## Future Improvement
+---
 
-- Authentication
-- Live Job API Integration
-- Scheduled ETL
-- Docker Deployment
-- Cloud Hosting
+## ✨ Features
 
-## 🚀 Quick Start
+- REST APIs built with FastAPI
+- PostgreSQL database
+- ETL pipeline for importing job postings
+- Skill extraction from job descriptions
+- Company hiring analytics
+- Salary analytics
+- Location analytics
+- Power BI interactive dashboard
+- Swagger API documentation
+- Deployed on Render
 
-### Option 2: Local Setup
+---
 
-1. **Install dependencies**
+## 🛠 Tech Stack
+
+### Backend
+- FastAPI
+- SQLAlchemy
+- Pydantic
+
+### Database
+- PostgreSQL
+
+### ETL
+- Pandas
+
+### Visualization
+- Power BI
+
+### Deployment
+- Render
+
+### Version Control
+- Git & GitHub
+
+---
+
+## 🏗 System Architecture
+
+```
+LinkedIn Jobs Dataset
+          │
+          ▼
+     ETL Pipeline
+          │
+          ▼
+     PostgreSQL
+          │
+          ▼
+     FastAPI APIs
+          │
+          ▼
+ Power BI Dashboard
+```
+
+---
+
+## 📂 Project Structure
+
+```
+job-market-analytics/
+│
+├── assets/
+│   └── dashboard.png
+│
+├── backend/
+│   ├── main.py
+│   ├── models.py
+│   ├── database.py
+│   ├── routes.py
+│   ├── schemas.py
+│   └── config.py
+│
+├── etl/
+│   ├── ingestion.py
+│   └── validation.py
+│
+├── scripts/
+│   ├── import_csv.py
+│   ├── update_skill_demand.py
+│   └── update_company_metrics.py
+│
+├── docs/
+│
+├── requirements.txt
+├── README.md
+├── ingest_jobs.py
+└── .gitignore
+```
+
+---
+
+## 📡 API Endpoints
+
+### Jobs
+
+- GET `/api/v1/jobs`
+- POST `/api/v1/jobs`
+- PUT `/api/v1/jobs/{id}`
+- DELETE `/api/v1/jobs/{id}`
+
+### Analytics
+
+- GET `/api/v1/analytics/skills`
+- GET `/api/v1/analytics/companies`
+- GET `/api/v1/analytics/salary-by-location`
+- GET `/api/v1/analytics/salary-by-skill`
+- GET `/api/v1/analytics/dashboard`
+
+---
+
+## ⚙ Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/JasrajRBurange/job-market-analytics.git
+```
+
+### Install Dependencies
+
 ```bash
 pip install -r requirements.txt
 ```
 
-2. **Setup PostgreSQL**
-```bash
-# Create database
-createdb job_market_db
+### Configure Environment
 
-# Update .env with your database URL
+Create a `.env` file.
+
+```env
+DATABASE_URL=your_database_url
 ```
 
-3. **Run application**
+### Run FastAPI
+
 ```bash
-cd backend
-python main.py
-# API will run on http://localhost:8000
+uvicorn backend.main:app --reload
 ```
 
+Swagger:
+
+```
+http://127.0.0.1:8000/docs
+```
+
+---
+
+## 📈 Power BI Dashboard
+
+The dashboard provides:
+
+- Total Jobs
+- Total Companies
+- Average Salary
+- Top Skills
+- Top Hiring Companies
+- Job Type Distribution
+- Jobs by Location
+- Interactive Filters
+
+---
+
+## 🚀 Future Improvements
+
+- JWT Authentication
+- Live Job API Integration
+- Scheduled ETL using APScheduler
+- Docker Deployment
+- Cloud Storage
+- Machine Learning based Salary Prediction
+
+---
 
 ## 👨‍💻 Author
 
-Jasraj Burange | RAIT, Navi Mumbai | Backend Developer | Data Science Major
+**Jasraj Rahul Burange**
+RAIT,
+Computer Engineering Student
 
----
-**For detailed API documentation**, visit the Swagger UI at `http://localhost:8000/docs` after starting the application.
+Navi Mumbai, India
+
+GitHub:
+https://github.com/JasrajRBurange
+
+
